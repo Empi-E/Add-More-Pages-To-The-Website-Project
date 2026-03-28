@@ -1,0 +1,153 @@
+body, html {
+  margin:0;
+  font-family:"Lato", sans-serif;
+  background-color:#b6f8ef;
+  color:#333;
+}
+
+.topnav {
+  overflow: hidden;
+  background-color: #333;
+  text-align:center;
+}
+
+.topnav a {
+  display:inline-block;
+  color:#1affa3;
+  padding:14px 20px;
+  text-decoration:none;
+}
+
+.topnav a:hover {
+  background-color:#111;
+  color:#fff;
+}
+
+header {
+  text-align:center;
+  padding:50px;
+  background:#282e34;
+  color:#fff;
+}
+
+.section {
+  text-align:center;
+  padding:50px 80px;
+}
+
+.section-light {
+  background-color:#f4f4f4;
+  color:#333;
+}
+
+.section-dark {
+  background-color:#282e34;
+  color:#ddd;
+}
+
+.gallery {
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.gallery figure {
+  text-align:center;
+}
+
+.gallery img {
+  width:200px;
+  height:auto;
+  border:3px solid #333;
+  border-radius:10px;
+}
+
+.gallery figcaption {
+  margin-top:10px;
+  font-weight:bold;
+  color:#282e34;
+}
+
+
+form {
+  text-align:left;
+  max-width:400px;
+  margin:auto;
+}
+
+form input, form textarea {
+  width:100%;
+  padding:10px;
+  margin:5px 0;
+  border:1px solid #ccc;
+  border-radius:5px;
+}
+
+form button {
+  background:#1affa3;
+  border:none;
+  padding:10px 20px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+form button:hover {
+  background:#111;
+  color:#fff;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  background:#333;
+  color:#fff;
+  margin-top:40px;
+}
+.dish {
+  margin:50px auto;
+  max-width:700px;
+  text-align:center;
+}
+
+.dish img {
+  width:100%;
+  max-width:500px;
+  border-radius:10px;
+  border:3px solid #333;
+}
+
+.dish h3 {
+  margin-top:20px;
+  font-size:26px;
+  color:#282e34;
+}
+
+.dish p {
+  margin-top:15px;
+  font-size:17px;
+  line-height:1.8;
+  color:#444;
+  text-align:justify;
+}
+.dish img {
+  width:250px;       /* fixed width */
+  height:250px;      /* fixed height */
+  object-fit:cover;  /* crops image neatly inside the box */
+  border-radius:10px;
+  border:3px solid #000000;
+  display:block;
+  margin:0 auto;     /* centers the image */
+}
+.explanation-box {
+  background-color: rgba(145, 154, 200, 0.536);   /* navy blue background */
+  color: #614747;              /* white text for readability */
+  padding: 20px;
+  margin: 20px auto;        /* spacing around each box */
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+  max-width: 700px;         /* keeps boxes neat */
+  text-align: justify;
+  line-height: 1.8;
+}
+
